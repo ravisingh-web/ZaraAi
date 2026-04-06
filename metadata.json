@@ -1,0 +1,5 @@
+{
+  "name": "Zara AI Assistant",
+  "description": "A hyper-realistic, voice-only AI assistant with a sharp-witted persona.",
+  "requestFramePermissions": ["microphone"]
+}
